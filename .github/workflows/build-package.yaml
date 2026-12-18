@@ -2,9 +2,6 @@ name: Build and upload Python package
 
 on:
   workflow_dispatch:
-  release:
-    types: [created, published]
-
 jobs:
   deploy:
     runs-on: ubuntu-latest
